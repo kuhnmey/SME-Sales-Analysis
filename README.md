@@ -1,10 +1,14 @@
 # SME-Sales-Analysis
 
+---
+
 ## Project Overview
 
 This project focuses on analyzing sales performance for a small and medium-sized business (SME) using Excel. The goal of the analysis was to better understand sales trends, customer purchasing behavior, profit performance, and operational patterns across different product categories and locations.
 
 The dashboard was created to turn raw sales data into meaningful business insights that are easy to understand and useful for decision-making.
+
+---
 
 ### Data Source
 - Dataset Type: Simulated Dataset
@@ -13,6 +17,8 @@ The dashboard was created to turn raw sales data into meaningful business insigh
 -  Dataset Focus: SME retail sales performance across different categories, locations, and payment methods
 
 The dataset was created to simulate real business sales operations and customer transactions.
+
+---
 
 ### Business Objective
 
@@ -26,6 +32,8 @@ The main objective of this project was to:
 -  Support smarter business and inventory decisions
 
 This analysis helps businesses understand where revenue is coming from and where improvements may be needed.
+
+---
 
 ### Dataset Summary
 
@@ -52,7 +60,9 @@ Dataset Information
 | Month	| Transaction month |
 | Date	| Transaction date |
 
-  ### Key Metrics Analyzed
+---
+
+ ### Key Metrics Analyzed
 
 The following KPIs and metrics were analyzed in the dashboard:
 
@@ -71,10 +81,17 @@ Customer & Operational Metrics
 -  Sales by state and city
 -  Monthly sales performance
 -  Profitability trends
-  
+
+---
+
+## Dashboard Preview
+<img width="881" height="421" alt="dashy" src="https://github.com/user-attachments/assets/39fa7714-1d70-425e-adb9-0f55ed1e3773" />
+
+---
+
 ### Key Insights
 
-1. Furniture Generated Strong Sales Performance
+1. Beverages Generated Strong Sales Performance
 
 Furniture appeared as one of the top-performing product categories in terms of total sales revenue.
 
@@ -85,20 +102,20 @@ The dataset showed that certain sales resulted in losses, highlighting possible 
 -  High operational costs
 -  Heavy discounts
 -  Low profit margins
-3. Cash and POS Were Common Payment Methods
 
-Most customers preferred paying through cash and POS transactions, showing the importance of maintaining flexible payment options.
-
-4. Sales Performance Varied Across Locations
+3. Sales Performance Varied Across Locations
 
 Some states and cities performed better than others, suggesting differences in customer demand and purchasing behavior.
-5. Product Demand Changed Across Months
+
+4. Product Demand Changed Across Months
 
 The monthly sales analysis showed fluctuations in sales performance throughout the year.
 
-6. Electronics and Groceries Maintained Consistent Demand
+5. Electronics and Groceries Maintained Consistent Demand
 
 These categories showed steady customer activity, making them important for maintaining regular revenue flow.
+
+---
 
 ### Recommendations
 1. Focus on High-Performing Product Categories
@@ -121,8 +138,6 @@ Top-performing states or cities can be studied to understand what is driving bet
 
 Since customers use different payment options, businesses should maintain convenient and flexible payment systems.
 
-## Dashboard Preview
-[Dashboard]<img width="881" height="421" alt="dashy" src="https://github.com/user-attachments/assets/39fa7714-1d70-425e-adb9-0f55ed1e3773" />
 
 ### Personal Reflection
 
